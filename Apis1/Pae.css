@@ -1,0 +1,432 @@
+:root {
+    --azul-profundo: #0f4c81;     /* Primary brand blue, bold and deep */
+    --azul-real: #2a6fdb;         /* Vibrant blue for accents and gradients */
+    --azul-suave: #88b4e7;        /* Lighter, softer blue for subtle backgrounds/borders */
+    --dorado: #d4af37;            /* Accent gold, for highlights */
+    --blanco: #ffffff;           /* Pure white, for clean backgrounds */
+    --gris-claro: #f5f7fa;        /* Off-white/light gray for general page background */
+    --sombra-ligera: 0 4px 15px rgba(0, 0, 0, 0.08); /* Lighter, diffused shadow */
+    --sombra-media: 0 8px 25px rgba(0, 0, 0, 0.12); /* Slightly stronger shadow for depth */
+    --sombra-hover: 0 12px 30px rgba(42, 111, 219, 0.2); /* Enhanced shadow on hover */
+}
+
+body {
+    font-family: 'Lora', 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333; /* Dark gray for primary text for excellent readability */
+    background-color: var(--gris-claro); /* Light, airy background */
+    line-height: 1.6; /* Slightly reduced for a tighter, modern feel */
+    min-height: 100vh; /* Ensure full viewport height */
+    display: flex; /* Using flexbox for overall layout */
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1200px; /* Slightly wider container for more content space */
+    margin: 0 auto;
+    padding: 0 30px; /* More padding on the sides */
+    width: 100%; /* Ensure container takes full width when smaller */
+    box-sizing: border-box; /* Include padding in width */
+}
+
+/* Header (Hero Section) */
+header {
+    background: linear-gradient(135deg, var(--azul-profundo) 0%, var(--azul-real) 100%);
+    color: var(--blanco);
+    padding: 100px 0 80px; /* Increased vertical padding for a grander feel */
+    text-align: center;
+    margin-bottom: 60px; /* More space below header */
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--sombra-media); /* A more prominent shadow for the header */
+    border-bottom-left-radius: 20px; /* Modern, rounded bottom corners */
+    border-bottom-right-radius: 20px;
+}
+
+/* Subtle background pattern/texture */
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><g fill="%23FFFFFF" fill-opacity="0.08"><circle cx="25" cy="25" r="3"></circle><circle cx="75" cy="75" r="3"></circle><circle cx="25" cy="75" r="3"></circle><circle cx="75" cy="25" r="3"></circle></g></svg>'); /* Subtle dot pattern */
+    background-size: 200px 200px; /* Adjust pattern density */
+    opacity: 0.8; /* More visible pattern */
+    z-index: 1; /* Below text */
+}
+
+/* Header text and elements */
+.header-content {
+    position: relative;
+    z-index: 2; /* Ensure content is above the background pattern */
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-family: 'Marcellus', serif; /* Use Marcellus for a modern-elegant touch */
+    font-size: 4.5rem; /* Slightly reduced for better balance */
+    font-weight: 400; /* Regular weight for a cleaner look */
+    letter-spacing: 2px; /* Subtle spacing */
+    margin: 0;
+    line-height: 1.2;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Stronger, smoother text shadow */
+}
+
+.logo::after {
+    content: "";
+    display: block;
+    width: 100px; /* Slightly wider underline */
+    height: 4px; /* Thicker underline */
+    background: var(--dorado);
+    margin: 25px auto 0; /* More spacing */
+    border-radius: 2px; /* Slightly rounded caps */
+}
+
+.subtitulo {
+    font-family: 'Montserrat', sans-serif; /* Montserrat for a clean, modern feel */
+    font-size: 1.4rem; /* Slightly larger */
+    opacity: 0.95; /* More prominent */
+    margin-top: 20px;
+    font-weight: 300;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+}
+
+/* Section Styling */
+.seccion {
+    background: var(--blanco);
+    border-radius: 15px; /* More pronounced rounded corners */
+    box-shadow: var(--sombra-ligera); /* Lighter, modern shadow */
+    padding: 50px; /* Increased padding */
+    margin-bottom: 50px; /* Consistent spacing */
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+    border: 1px solid rgba(0, 0, 0, 0.05); /* Very subtle border */
+}
+
+.seccion:hover {
+    transform: translateY(-8px); /* More noticeable lift */
+    box-shadow: var(--sombra-hover); /* Enhanced shadow on hover */
+}
+
+.seccion h2 {
+    color: var(--azul-profundo); /* Keep the deep blue for headings */
+    margin-top: 0;
+    padding-bottom: 20px; /* More spacing below heading */
+    border-bottom: 2px solid var(--azul-suave); /* Softer, modern border */
+    font-size: 2.2rem; /* Larger, more impactful headings */
+    font-family: 'Marcellus', serif; /* Consistent elegant touch for headings */
+    position: relative;
+    text-align: center; /* Center section headings */
+}
+
+.seccion h2 i {
+    margin-right: 15px; /* More space for icon */
+    color: var(--dorado);
+}
+
+.datos-pae {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Slightly larger min-width for cards */
+    gap: 30px; /* Increased gap */
+    margin-top: 50px; /* More spacing from heading */
+}
+
+.dato {
+    background: var(--blanco); /* White background for data cards */
+    padding: 30px; /* More padding inside cards */
+    border-radius: 12px; /* Modern rounded corners */
+    text-align: center;
+    border: 1px solid var(--azul-suave); /* Subtle light blue border */
+    box-shadow: var(--sombra-ligera); /* Lighter initial shadow */
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); /* Smoother, more complex transition */
+}
+
+.dato:hover {
+    transform: translateY(-10px); /* Significant lift on hover */
+    box-shadow: 0 15px 35px rgba(42, 111, 219, 0.2); /* Enhanced shadow on hover */
+    background: linear-gradient(135deg, var(--azul-claro), var(--blanco)); /* Subtle gradient on hover */
+}
+
+.dato h3 {
+    margin-top: 0;
+    color: var(--azul-profundo);
+    font-size: 1.25rem; /* Slightly larger heading */
+    font-weight: 600; /* Bolder */
+    margin-bottom: 15px;
+}
+
+.dato p {
+    font-size: 2.8rem; /* Larger, more impactful numbers */
+    font-weight: 700; /* Extra bold for numbers */
+    color: var(--azul-real); /* Vibrant blue for numbers */
+    margin: 20px 0 0;
+    position: relative;
+    display: inline-block;
+}
+
+.dato p::after {
+    content: "";
+    position: absolute;
+    bottom: -15px; /* More space below line */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px; /* Wider line */
+    height: 3px; /* Thicker line */
+    background: var(--dorado);
+    border-radius: 2px;
+}
+
+.beneficiarios {
+    margin-top: 40px; /* More space above list */
+}
+
+.beneficiarios ul {
+    columns: 2;
+    column-gap: 50px; /* More space between columns */
+    padding-left: 20px;
+    list-style: none; /* Remove default bullet points */
+    text-align: left;
+}
+
+.beneficiarios li {
+    margin-bottom: 15px; /* More space between list items */
+    break-inside: avoid;
+    position: relative;
+    padding-left: 35px; /* More space for custom bullet */
+    font-size: 1.05rem;
+    color: #555; /* Softer text color */
+}
+
+.beneficiarios li::before {
+    content: "\f00c"; /* Checkmark icon (Font Awesome Solid) */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: var(--azul-real); /* Vibrant blue checkmark */
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.2rem;
+}
+
+.destacado {
+    background: linear-gradient(135deg, var(--azul-profundo), var(--azul-real));
+    color: var(--blanco);
+    box-shadow: 0 15px 40px rgba(15, 76, 129, 0.3); /* Stronger shadow for highlighted section */
+    border: none; /* Remove subtle border for this section */
+}
+
+.destacado h2 {
+    color: var(--blanco);
+    border-bottom-color: rgba(255,255,255,0.4); /* Lighter border for contrast */
+}
+
+.destacado .beneficiarios li {
+    color: var(--blanco); /* White text for list items in highlighted section */
+    opacity: 0.9;
+}
+
+.destacado .beneficiarios li::before {
+    color: var(--dorado); /* Gold checkmark in highlighted section */
+}
+
+.graficos-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px; /* Increased gap */
+    margin-top: 50px;
+}
+
+.grafico-card {
+    background: var(--blanco);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: var(--sombra-ligera);
+    border: 1px solid rgba(0, 0, 0, 0.05); /* Subtle border */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grafico-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-media);
+}
+
+.grafico-card h3 {
+    color: var(--azul-profundo);
+    margin-top: 0;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.chart-container {
+    position: relative;
+    height: 450px; /* Increased height for charts */
+    width: 100%;
+}
+
+.dos-columnas {
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, var(--azul-profundo), #0a3a6a);
+    color: var(--blanco);
+    text-align: center;
+    padding: 40px 0; /* More padding */
+    margin-top: 80px; /* More space above footer */
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1); /* Subtle top shadow */
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; /* Spacing for elements in footer */
+}
+
+.social-icons {
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    color: var(--blanco);
+    margin: 0 15px; /* More space between icons */
+    font-size: 1.5rem; /* Larger icons */
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: var(--dorado);
+    transform: scale(1.1); /* Slight grow effect */
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .container {
+        padding: 0 20px;
+    }
+    header {
+        padding: 80px 0 60px;
+    }
+    .logo {
+        font-size: 3.8rem;
+    }
+    .subtitulo {
+        font-size: 1.2rem;
+    }
+    .seccion {
+        padding: 40px 30px;
+    }
+    .seccion h2 {
+        font-size: 1.8rem;
+    }
+    .datos-pae {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+    .dato p {
+        font-size: 2.4rem;
+    }
+    .beneficiarios ul {
+        column-gap: 30px;
+    }
+    .chart-container {
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo {
+        font-size: 3rem;
+    }
+    .subtitulo {
+        font-size: 1.1rem;
+    }
+    .beneficiarios ul {
+        columns: 1;
+        padding-left: 0;
+        text-align: left;
+    }
+    .beneficiarios li {
+        padding-left: 25px;
+    }
+    .beneficiarios li::before {
+        left: 0;
+    }
+    .seccion {
+        padding: 30px 20px;
+        margin-bottom: 30px;
+    }
+    .datos-pae {
+        grid-template-columns: 1fr;
+    }
+    .dos-columnas {
+        grid-template-columns: 1fr;
+    }
+    .chart-container {
+        height: 300px;
+    }
+    header {
+        padding: 60px 0 40px;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+    .back-button {
+        position: static; /* Make it flow naturally on small screens */
+        margin: 20px auto; /* Center it below the header on small screens */
+        transform: none; /* Remove any transform */
+        box-shadow: none; /* Remove shadow */
+    }
+    .footer {
+        margin-top: 50px;
+    }
+}
+
+/* Botón de Volver (Adjusted for better integration and modern look) */
+.back-button {
+    background: linear-gradient(135deg, var(--azul-real) 0%, var(--azul-suave) 100%); /* Vibrant blue gradient */
+    color: var(--blanco);
+    text-decoration: none;
+    border-radius: 50px; /* Fully rounded, pill shape */
+    font-family: 'Montserrat', sans-serif; /* Modern font for button */
+    font-size: 1.05rem; /* Slightly larger */
+    font-weight: 600; /* Bolder text */
+    padding: 14px 28px; /* Generous padding */
+    transition: all 0.3s ease; /* Smooth transitions for all properties */
+    box-shadow: var(--sombra-media); /* Clearer shadow */
+    border: none;
+    cursor: pointer;
+    position: fixed; /* Fixed position for larger screens */
+    bottom: 30px; /* Consistent bottom positioning */
+    right: 30px; /* Positioned to the right for "Volver" button */
+    z-index: 1001; /* Ensure it's above other content */
+    letter-spacing: 0.5px;
+}
+
+.back-button:hover {
+    background: linear-gradient(135deg, var(--azul-profundo) 0%, var(--azul-real) 100%); /* Stronger gradient on hover */
+    transform: translateY(-5px); /* More pronounced lift */
+    box-shadow: var(--sombra-hover); /* Enhanced shadow on hover */
+}
+
+.back-button:active {
+    transform: translateY(1px); /* Slight press effect */
+    box-shadow: 0 2px 10px rgba(42, 111, 219, 0.2); /* Recessed shadow */
+}
+
+.back-button::before {
+    content: "← ";
+    margin-right: 8px; /* More space for arrow */
+    font-weight: 900; /* Make arrow bold */
+}

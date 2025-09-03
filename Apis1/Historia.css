@@ -1,0 +1,236 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e6f0ff 0%, #c9e0ff 50%, #a5c8ff 100%);
+    color: #2a3f5f;
+    font-family: 'Lora', serif;
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+/* Encabezado Premium */
+.encabezado-premium {
+    background: linear-gradient(135deg, #1a3a8f 0%, #0a225e 100%);
+    color: white;
+    padding: 80px 0 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 100, 0.2);
+    margin-bottom: 50px;
+}
+
+.encabezado-premium::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #a5c8ff, #4d8bf0, #a5c8ff);
+}
+
+.titulo-encabezado {
+    font-family: 'lora';
+    font-size: 4.5rem;
+    margin: 0;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    position: relative;
+    display: inline-block;
+    padding-bottom: 20px;
+}
+
+.titulo-encabezado::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #a5c8ff, transparent);
+}
+
+.subtitulo-encabezado {
+    font-family: 'lora', serif;
+    font-size: 1.8rem;
+    margin-top: 20px;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 300;
+}
+
+.decoracion-encabezado {
+    position: absolute;
+    opacity: 0.1;
+}
+
+.decoracion-1 {
+    top: 20px;
+    left: 5%;
+    font-size: 6rem;
+}
+
+.decoracion-2 {
+    bottom: 10px;
+    right: 8%;
+    font-size: 5rem;
+}
+
+.historia-container {
+    max-width: 900px;
+    margin: -80px auto 50px;
+    padding: 60px 40px;
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 100, 0.15);
+    position: relative;
+    z-index: 2;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.titulo-historia {
+    font-family: 'lora';
+    text-align: center;
+    font-size: 2.8rem;
+    color: #1a3a8f;
+    margin-bottom: 50px;
+    position: relative;
+    padding-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.titulo-historia:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 3px;
+    background: linear-gradient(90deg, #1a3a8f, #4d8bf0, #1a3a8f);
+    border-radius: 3px;
+}
+
+.texto-historia {
+    font-size: 1.15rem;
+    text-align: justify;
+    margin-bottom: 35px;
+    color: #2a3f5f;
+}
+
+.destacado {
+    background: linear-gradient(90deg, #f5f9ff 0%, #e8f1ff 100%);
+    padding: 30px 35px;
+    border-left: 5px solid #4d8bf0;
+    margin: 40px 0;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 3px 3px 15px rgba(0, 0, 100, 0.08);
+    font-style: 'lora';
+    position: relative;
+    overflow: hidden;
+    font-family: 'Lora', serif;
+    font-size: 1.2rem;
+    color: #1a3a8f;
+}
+
+.destacado:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, #1a3a8f, #4d8bf0, #1a3a8f);
+}
+
+.fecha-importante {
+    font-weight: 700;
+    color: #1a3a8f;
+    background-color: rgba(77, 139, 240, 0.15);
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-family: 'lora', serif;
+}
+
+.footer {
+    margin-top: 30px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.2);
+    font-size: 0.9em;
+    text-align: center;
+}
+
+.separador {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(26, 58, 143, 0.2), transparent);
+    margin: 50px 0;
+}
+
+/* Botón de volver */
+.back-button {
+    background-color: transparent;
+    display: inline-block;
+    margin: 30px auto;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #1a3a8f 0%, #3a6ea5 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-family: 'lora', serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: all 0.4s;
+    box-shadow: 0 4px 15px rgba(26, 58, 143, 0.2);
+    border: none;
+    cursor: pointer;
+}
+
+.back-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(26, 58, 143, 0.3);
+}
+
+.back-button:active {
+    transform: translateY(1px);
+}
+
+.back-button::before {
+    content: "←";
+    margin-right: 8px;
+}
+
+@media (max-width: 768px) {
+    .encabezado-premium {
+        padding: 60px 0 40px;
+    }
+    
+    .titulo-encabezado {
+        font-size: 2.8rem;
+        padding-bottom: 15px;
+    }
+    
+    .subtitulo-encabezado {
+        font-size: 1.3rem;
+    }
+    
+    .historia-container {
+        padding: 40px 20px;
+        margin: -60px 15px 30px;
+    }
+    
+    .titulo-historia {
+        font-size: 2.2rem;
+    }
+    
+    .texto-historia {
+        font-size: 1.05rem;
+    }
+    
+    .back-button {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+}

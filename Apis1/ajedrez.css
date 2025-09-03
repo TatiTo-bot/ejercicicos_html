@@ -1,0 +1,404 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@300;400;600;700&display=swap');
+
+:root {
+    --azul-menu: #4a90e2;
+    --azul-oscuro: #0a2463;
+    --azul-medio: #3e5c9a;
+    --azul-claro: #5b7bb4;
+    --azul-suave: #e6f0ff;
+    --blanco: #ffffff;
+    --gris-claro: #f5f7fa;
+    --dorado: #FFD700;
+    --sombra-suave: 0 5px 15px rgba(0, 0, 0, 0.08);
+    --sombra-media: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lora', serif;
+    background-color: var(--gris-claro);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header del Deporte */
+.deporte-header {
+    background: linear-gradient(135deg, var(--azul-oscuro) 0%, var(--azul-medio) 50%, var(--azul-claro) 100%);
+    color: var(--blanco);
+    padding: 5rem 0 4rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.deporte-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>');
+    background-size: 50px 50px;
+    animation: float 20s infinite linear;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    100% { transform: translateY(-100vh) rotate(360deg); }
+}
+
+.deporte-header::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: linear-gradient(90deg, transparent, var(--dorado) 20%, var(--dorado) 80%, transparent);
+    animation: shimmer 3s infinite ease-in-out;
+}
+
+@keyframes shimmer {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}
+
+.deporte-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    color: var(--dorado);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 1;
+}
+
+.deporte-header h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 1;
+}
+
+.deporte-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0.9;
+    margin-bottom: 1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--dorado);
+    color: var(--azul-oscuro);
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* Contenedor Principal */
+.container {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+/* Sección de Información Principal */
+.deporte-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.deporte-info {
+    background: var(--blanco);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: var(--sombra-suave);
+    border-left: 6px solid var(--azul-medio);
+    position: relative;
+    overflow: hidden;
+}
+
+.deporte-info::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, var(--azul-suave) 0%, transparent 70%);
+    border-radius: 50%;
+    transform: translate(50%, -50%);
+}
+
+.deporte-info h2 {
+    color: var(--azul-oscuro);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--azul-suave);
+    padding-bottom: 0.5rem;
+    position: relative;
+}
+
+.deporte-info h3 {
+    color: var(--azul-medio);
+    font-size: 1.3rem;
+    margin: 2rem 0 1rem 0;
+}
+
+.deporte-info p {
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.deporte-info ul {
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.deporte-info li {
+    margin-bottom: 0.8rem;
+    color: #555;
+    position: relative;
+}
+
+.deporte-info li::before {
+    content: "→";
+    color: var(--azul-medio);
+    font-weight: bold;
+    position: absolute;
+    left: -1.5rem;
+}
+
+/* Galería de Imágenes */
+.deporte-gallery {
+    background: var(--blanco);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: var(--sombra-suave);
+    position: relative;
+    overflow: hidden;
+}
+
+.deporte-gallery::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, var(--dorado) 0%, transparent 70%);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.1;
+}
+
+.gallery-title {
+    color: var(--azul-oscuro);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.main-image {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--sombra-media);
+    position: relative;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.main-image:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1rem;
+}
+
+.gallery-item {
+    height: 120px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--sombra-suave);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-media);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Sección de Horarios y Contacto */
+.info-extra {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 4rem 0;
+}
+
+.horarios-card,
+.contacto-card {
+    background: var(--blanco);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--sombra-suave);
+    border-top: 4px solid var(--dorado);
+}
+
+.card-title {
+    color: var(--azul-oscuro);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.card-title i {
+    color: var(--azul-medio);
+}
+
+.horario-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--azul-suave);
+}
+
+.horario-dia {
+    font-weight: 600;
+    color: var(--azul-medio);
+}
+
+.horario-hora {
+    color: #555;
+}
+
+.contacto-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.contacto-item:hover {
+    background-color: var(--azul-suave);
+}
+
+.contacto-item i {
+    color: var(--azul-medio);
+    font-size: 1.2rem;
+    margin-right: 1rem;
+    width: 20px;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    background: var(--azul-menu);
+    color: var(--blanco);
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 4rem;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .deporte-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .info-extra {
+        grid-template-columns: 1fr;
+    }
+    
+    .deporte-header h1 {
+        font-size: 2.8rem;
+    }
+    
+    .container {
+        padding: 0 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .deporte-header {
+        padding: 3rem 0 2rem;
+    }
+    
+    .deporte-header h1 {
+        font-size: 2.2rem;
+    }
+    
+    .deporte-icon {
+        font-size: 3rem;
+    }
+    
+    .container {
+        margin: 2rem auto;
+        padding: 0 1rem;
+    }
+    
+    .deporte-info,
+    .deporte-gallery {
+        padding: 1.5rem;
+    }
+    
+    .main-image {
+        height: 250px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .gallery-item {
+        height: 100px;
+    }
+}

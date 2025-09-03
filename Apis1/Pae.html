@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>PAE</title>
+  <link rel="stylesheet" href="menu.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li class="dropdown">
+        <a href="Noticias.html">Noticias</a>
+      </li>
+      <li class="dropdown">
+        <a href="#" class="dropdown-btn">Nosotros</a>
+        <ul class="dropdown-menu">
+          <li><a href="Historia.html">Historia</a></li>
+          <li><a href="Himno.html">Himno</a></li>
+          <li><a href="Simbolos.html">Símbolos</a></li>
+          <li><a href="Misionyvision.html">Misión y Visión</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="#" class="dropdown-btn">Académico</a>
+        <ul class="dropdown-menu">
+          <li><a href="Proyectos.html">Proyectos y Centros de Interés</a></li>
+          <li><a href="Manual.html">Manual De Convivencia</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="#" class="dropdown-btn">Servicios</a>
+        <ul class="dropdown-menu">
+          <li><a href="Pae.html">PAE</a></li>
+          <li><a href="Club.html">Club Deportivo</a></li>
+          <li><a href="Asopadres.html">Asopadres</a></li>
+          <li><a href="Directivos.html">Directivos</a></li>
+        </ul>
+      </li>
+      <li><a href="Notas.html">Notas</a></li>
+    </ul>
+  </nav>
+
+  <!-- Resto del contenido -->
+
+  <script src="menu.js"></script>
+</body>
+</html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>PAE - Programa de Alimentación Escolar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="Pae.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">PAE</h1>
+            <p class="subtitulo">Programa Integral de Alimentación Escolar - Garantizando nutrición y educación para el futuro</p>
+            
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="seccion">
+            <h2><i class="fas fa-info-circle"></i>Información General</h2>
+            <p>El Programa de Alimentación Escolar (PAE) es una iniciativa gubernamental crucial destinada a proporcionar complementos alimenticios a los estudiantes de instituciones educativas públicas, especialmente aquellos en situación de vulnerabilidad. Su objetivo principal es mejorar el acceso y la permanencia escolar, contribuir al desarrollo integral de los estudiantes y promover hábitos alimentarios saludables.</p>
+            <div class="datos-pae">
+                <div class="dato"><h3>Beneficiarios Actuales</h3><p>15,248</p></div>
+                <div class="dato"><h3>Instituciones Beneficiadas</h3><p>87</p></div>
+                <div class="dato"><h3>Comidas Diarias Servidas</h3><p>32,500</p></div>
+                <div class="dato"><h3>Municipios Cubiertos</h3><p>14</p></div>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2><i class="fas fa-chart-line"></i>Estadísticas y Gráficos</h2>
+            <div class="graficos-container dos-columnas">
+                <div class="grafico-card">
+                    <h3>Beneficiarios por Nivel Educativo</h3>
+                    <div class="chart-container">
+                        <canvas id="nivelEducativoChart"></canvas>
+                    </div>
+                </div>
+                <div class="grafico-card">
+                    <h3>Cobertura por Municipio</h3>
+                    <div class="chart-container">
+                        <canvas id="municipiosChart"></canvas>
+                    </div>
+                </div>
+                <div class="grafico-card">
+                    <h3>Evolución de Beneficiarios (Últimos 5 años)</h3>
+                    <div class="chart-container">
+                        <canvas id="evolucionChart"></canvas>
+                    </div>
+                </div>
+                <div class="grafico-card">
+                    <h3>Distribución de Alimentos</h3>
+                    <div class="chart-container">
+                        <canvas id="alimentosChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion destacado">
+            <h2><i class="fas fa-users"></i>Beneficiarios</h2>
+            <div class="beneficiarios">
+                <ul>
+                    <li>Institución Educativa Agroindustrial La Pradera</li>
+                    <li>Institución Educativa Técnica General Santander</li>
+                    <li>Institución Educativa Técnica San Antonio Norte</li>
+                    <li>Colegio Guillermo León Valencia</li>
+                    <li>Colegio Técnico Municipal Francisco de Paula Santander</li>
+                    <li>Colegio Técnico Municipal Simón Bolívar</li>
+                    <li>Institución Educativa Colegio La Nueva Familia</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2><i class="fas fa-map-marked-alt"></i>Cobertura y Alcance</h2>
+            <p>El PAE actualmente beneficia a estudiantes en 14 municipios de la región, llegando a 87 instituciones educativas. El programa se esfuerza por alcanzar a las comunidades más vulnerables, asegurando que la alimentación sea un pilar fundamental para su desarrollo educativo.</p>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p>&copy; 2025 Colegio Nacionalizado La Presentación - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="Pae.js"></script>
+</body>
+</html>

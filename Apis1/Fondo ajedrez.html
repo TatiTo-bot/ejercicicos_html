@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajedrez - Club Deportivo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="ajedrez.css"> </head>
+<body>
+    <header class="deporte-header">
+        <div class="deporte-icon">
+            <i class="fas fa-chess"></i> </div>
+        <h1>Ajedrez</h1> <p class="deporte-subtitle">Estrategia, concentración y pensamiento analítico</p> <div class="badge">Competitivo</div> </header>
+
+    <div class="container">
+        <section class="deporte-content">
+            <div class="deporte-info">
+                <h2>Sobre el Ajedrez</h2>
+                <p>
+                    El ajedrez es mucho más que un juego; es una disciplina que desarrolla el pensamiento estratégico, 
+                    la concentración y la toma de decisiones. En nuestro club, formamos jugadores desde nivel básico 
+                    hasta avanzado, participando en torneos locales, regionales y nacionales.
+                </p>
+
+                <h3>Objetivos del Programa</h3>
+                <ul>
+                    <li>Desarrollar habilidades de pensamiento lógico y estratégico</li>
+                    <li>Mejorar la concentración y la memoria</li>
+                    <li>Fomentar la disciplina y el respeto hacia el oponente</li>
+                    <li>Preparar jugadores para competencias oficiales</li>
+                    <li>Cultivar la paciencia y el análisis profundo</li>
+                </ul>
+
+                <h3>Beneficios</h3>
+                <p>
+                    La práctica del ajedrez mejora significativamente el rendimiento académico, desarrolla la capacidad 
+                    de resolución de problemas y fortalece la autoestima. Nuestros estudiantes han obtenido excelentes 
+                    resultados en competencias departamentales y nacionales.
+                </p>
+
+                <h3>Metodología</h3>
+                <ul>
+                    <li>Clases teóricas de aperturas, medio juego y finales</li>
+                    <li>Práctica constante entre estudiantes</li>
+                    <li>Análisis de partidas de grandes maestros</li>
+                    <li>Participación en torneos internos</li>
+                    <li>Preparación para competencias externas</li>
+                </ul>
+            </div>
+
+            <div class="deporte-gallery">
+                <h2 class="gallery-title">Galería</h2>
+                <div class="main-image">
+                    <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ajedrez Principal">
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Tablero de Ajedrez">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1611195974226-ef16628f2625?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Competencia">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1528819622765-d6bcf132f793?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Estudiantes jugando">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1560438718-eb61b0ef8c6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Trofeos">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-extra">
+            <div class="horarios-card">
+                <h3 class="card-title">
+                    <i class="fas fa-clock"></i>
+                    Horarios de Entrenamiento
+                </h3>
+                <div class="horario-item">
+                    <span class="horario-dia">Lunes</span>
+                    <span class="horario-hora">2:30 PM - 4:30 PM</span>
+                </div>
+                <div class="horario-item">
+                    <span class="horario-dia">Miércoles</span>
+                    <span class="horario-hora">2:30 PM - 4:30 PM</span>
+                </div>
+                <div class="horario-item">
+                    <span class="horario-dia">Viernes</span>
+                    <span class="horario-hora">2:30 PM - 4:30 PM</span>
+                </div>
+                <div class="horario-item">
+                    <span class="horario-dia">Sábados</span>
+                    <span class="horario-hora">8:00 AM - 11:00 AM</span>
+                </div>
+            </div>
+
+            <div class="contacto-card">
+                <h3 class="card-title">
+                    <i class="fas fa-user"></i>
+                    Entrenador
+                </h3>
+                <div class="contacto-item">
+                    <i class="fas fa-user-tie"></i>
+                    <span><strong>Prof. Juan Carlos Mendoza</strong><br>Maestro FIDE - 15 años de experiencia</span>
+                </div>
+                <div class="contacto-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>ajedrez@colpre.edu.co</span>
+                </div>
+                <div class="contacto-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+57 320 456 7890</span>
+                </div>
+                <div class="contacto-item">
+                    <i class="fas fa-trophy"></i>
+                    <span>Campeón Departamental 2019-2022</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 Colegio Nacionalizado La Presentación - Club Deportivo</p>
+    </footer>
+
+    <script>
+        // Galería interactiva
+        document.addEventListener('DOMContentLoaded', function() {
+            const galleryItems = document.querySelectorAll('.gallery-item img');
+            const mainImage = document.querySelector('.main-image img');
+            
+            galleryItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    mainImage.src = this.src;
+                    mainImage.alt = this.alt;
+                });
+            });
+
+            // Animación suave para elementos
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Aplicar animación a las tarjetas
+            const animatedElements = document.querySelectorAll('.deporte-info, .deporte-gallery, .horarios-card, .contacto-card');
+            animatedElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>

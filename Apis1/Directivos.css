@@ -1,0 +1,312 @@
+:root {
+  --azul-clarisimo: #e6f2ff;
+  --azul-claro: #b3d7ff;
+  --azul-medio: #4a90e2;
+  --azul-oscuro: #1a5ca3;
+  --amarillo-vivo: #ffd700;
+  --amarillo-claro: #fff4b8;
+  --blanco: #ffffff;
+  --blanco-transparente: rgba(255, 255, 255, 0.95);
+  --sombra: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: 'lora', sans-serif;
+  line-height: 1.7;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--azul-clarisimo);
+  background-attachment: fixed;
+  position: relative;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px;
+  background-color: var(--blanco-transparente);
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+  border: 1px solid var(--azul-claro);
+  position: relative;
+}
+
+.btn-volver {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: var(--amarillo-vivo);
+  color: var(--azul-oscuro);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  font-family: 'lora', sans-serif;
+  font-weight: 500;
+}
+
+.btn-volver:hover {
+  background: var(--amarillo-claro);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: var(--azul-oscuro);
+  font-size: 3rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--azul-oscuro);
+  font-size: 2rem;
+  margin: 50px 0 30px;
+  text-align: center;
+  position: relative;
+}
+
+h2:after {
+  content: '';
+  position: absolute;
+  width: 80px;
+  height: 3px;
+  background: var(--amarillo-vivo);
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.subtitle {
+  color: var(--azul-oscuro);
+  font-size: 1.2rem;
+  font-weight: 400;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.subtitle:after {
+  content: '';
+  position: absolute;
+  width: 50px;
+  height: 3px;
+  background: var(--amarillo-vivo);
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.directivo-card {
+  background: var(--blanco-transparente);
+  border-radius: 12px;
+  overflow: hidden;
+  width: 280px;
+  box-shadow: var(--sombra);
+  transition: all 0.4s ease;
+  position: relative;
+  border-top: 4px solid var(--amarillo-vivo);
+  border: 1px solid var(--azul-claro);
+}
+
+.directivo-general {
+  width: 350px;
+}
+
+.directivo-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-header,
+.card-header-general {
+  background: transparent;
+  height: 20px;
+}
+
+.card-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 4px solid var(--blanco);
+  object-fit: cover;
+  position: absolute;
+  bottom: -55px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--amarillo-claro);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.card-photo-general {
+  width: 130px;
+  height: 130px;
+  bottom: -65px;
+}
+
+.directivo-card:hover .card-photo {
+  transform: translateX(-50%) scale(1.05);
+  border-color: var(--amarillo-vivo);
+}
+
+.card-body {
+  padding: 70px 25px 30px;
+  text-align: center;
+}
+
+.card-body-general {
+  padding: 80px 25px 30px;
+}
+
+.nombre {
+  font-family: 'lora', serif;
+  color: var(--azul-oscuro);
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.nombre-general {
+  font-size: 1.6rem;
+}
+
+.cargo {
+  color: var(--amarillo-vivo);
+  font-weight: 500;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.cargo-general {
+  font-size: 1.1rem;
+}
+
+.descripcion {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.descripcion-general {
+  font-size: 1rem;
+}
+
+.contacto {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.contacto a {
+  color: var(--azul-oscuro);
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--amarillo-claro);
+}
+
+.contacto a:hover {
+  color: var(--blanco);
+  background-color: var(--amarillo-vivo);
+  transform: translateY(-3px);
+}
+
+footer {
+  text-align: center;
+  margin-top: 80px;
+  padding: 25px;
+  background-color: var(--blanco-transparente);
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+  color: var(--azul-oscuro);
+  border: 1px solid var(--azul-claro);
+}
+
+.decoracion-amarilla {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.15) 0%, transparent 70%);
+  z-index: -1;
+}
+
+.decoracion-1 {
+  top: 10%;
+  left: 5%;
+}
+
+.decoracion-2 {
+  bottom: 10%;
+  right: 5%;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .team-container {
+    gap: 50px;
+  }
+
+  .directivo-general {
+    width: 280px;
+  }
+
+  .card-header-general {
+    height: 20px;
+  }
+
+  .card-photo-general {
+    width: 110px;
+    height: 110px;
+    bottom: -55px;
+  }
+
+  .btn-volver {
+    top: 15px;
+    right: 15px;
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}

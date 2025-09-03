@@ -1,0 +1,295 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: #5a4a3a;
+    line-height: 1.6;
+    position: relative;
+    background-color: #f9f5f0;
+}
+
+.hero-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf') center/cover no-repeat;
+    opacity: 0.9;
+    z-index: -1;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+    filter: brightness(0.97) contrast(1.08) saturate(1.1);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    background-color: rgba(255, 253, 245, 0.92);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 30px 0;
+    background: linear-gradient(135deg, #c9a66b 0%, #a67c52 100%);
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    margin: 0;
+    font-size: 2.5em;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.header p {
+    font-weight: 300;
+    margin: 10px 0 0;
+    font-size: 1.2em;
+}
+
+/* Cita */
+.quote-box {
+    text-align: center;
+    margin: 40px 0;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-left: 4px solid #c9a66b;
+}
+
+.van-gogh-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5em;
+    color: #8c6e3d;
+    font-style: italic;
+    margin: 0;
+}
+
+.van-gogh-author {
+    font-weight: 300;
+    color: #7a6b5a;
+    margin-top: 10px;
+}
+
+.shield {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    background-color: rgba(255, 248, 225, 0.8);
+    border: 2px dashed #c9a66b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s;
+}
+
+.shield:hover {
+    transform: scale(1.05);
+}
+
+.shield-text {
+    margin-top: 15px;
+    color: #7a6b5a;
+    font-style: italic;
+}
+
+/* Secciones */
+.info-section {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 30px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.info-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #a67c52;
+}
+
+.info-section ul {
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+
+.info-section li {
+    margin-bottom: 10px;
+}
+
+/* Tarjetas de características */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.feature-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: all 0.3s;
+    border-top: 3px solid transparent;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    border-top: 3px solid #c9a66b;
+}
+
+.feature-card h3 {
+    color: #8c6e3d;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Sección de Valores */
+.values-section {
+    margin: 40px 0;
+}
+
+.values-section h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    color: #a67c52;
+    margin-bottom: 30px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.value-card {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(166, 124, 82, 0.15);
+}
+
+.value-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.value-card h3 {
+    color: #8c6e3d;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    color: #5a4a3a;
+    font-size: 0.95em;
+}
+
+/* Equipo de Formadores */
+.team-section {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 3rem 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.team-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #a67c52;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.team-section h2 i {
+    color: #c9a66b;
+    margin-right: 0.5rem;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.team-member {
+    background: #fff9ee;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(201, 166, 107, 0.2);
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(166, 124, 82, 0.1);
+    background: #c9a66b;
+    color: white;
+}
+
+.team-member:hover .name,
+.team-member:hover .role {
+    color: white;
+}
+
+.name {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #5a4a3a;
+}
+
+.role {
+    color: #8c6e3d;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #a67c52 0%, #8c6e3d 100%);
+    color: white;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.footer p:first-child {
+    font-weight: 500;
+}

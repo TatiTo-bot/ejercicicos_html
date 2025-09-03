@@ -1,0 +1,368 @@
+/* Estilos generales */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #cbd68ec5;
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-blend-mode: overlay;
+            background-color: rgba(240, 237, 221, 0.87);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Bandas de colores matemáticos */
+        .math-colors {
+            display: flex;
+            height: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .color-band {
+            flex: 1;
+        }
+
+        .deep-blue {
+            background-color: #1A237E;
+        }
+
+        .teal {
+            background-color: #00897B;
+        }
+
+        .orange {
+            background-color: #FB8C00;
+        }
+
+        .purple {
+            background-color: #6A1B9A;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .header h1 {
+            font-family: 'Roboto Slab', serif;
+            font-weight: 700;
+            margin: 10px 0 0;
+            font-size: 2.5em;
+            color: #1A237E;
+        }
+
+        .header p {
+            font-weight: 600;
+            margin: 15px 0 0;
+            font-size: 1.2em;
+            color: #FB8C00;
+        }
+
+        /* Sección introductoria */
+        .intro-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .intro-section h2 {
+            font-family: 'Roboto Slab', serif;
+            color: #1A237E;
+            margin-top: 0;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            text-align: center;
+            position: relative;
+        }
+        .intro-section h1:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background:  rgba(255, 255, 255, 0.95);
+           }
+
+        .intro-section p {
+            margin-bottom: 25px;
+        }
+
+        .purpose-card {
+            background: #f0f7f7;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            border: 1px solid #00897B;
+        }
+
+        .purpose-card h3 {
+            color: #1A237E;
+            margin-top: 0;
+        }
+
+        /* Contenido principal */
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        /* Secciones */
+        .section {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-top: 4px solid #FB8C00;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .section h2 {
+            font-family: 'Roboto Slab', serif;
+            color: #1A237E;
+            margin-top: 0;
+            font-size: 1.5em;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .section i {
+            margin-right: 10px;
+            color: #6A1B9A;
+        }
+
+        .section ul {
+            padding-left: 20px;
+        }
+
+        .section li {
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .section li:before {
+            color: #FB8C00;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        /* Sección valores */
+        .values-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            padding: 45px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .values-section h1 {
+            font-family: 'Roboto Slab', serif;
+            color: #1A237E;
+            margin-top: 0;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            text-align: center;
+            position: relative;
+        }
+           .values-section h1:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background:  rgba(255, 255, 255, 0.95);
+           }
+
+
+        .values-grid {
+            text-decoration: center;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .value-item {
+            background: #f0f7f7;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+            transition: all 0.3s;
+            border: 1px solid #00897B20;
+        }
+
+        .value-item:hover {
+            background: #e0f2f1;
+            transform: translateY(-6px);
+        }
+
+        .value-item i {
+            font-size: 2em;
+            color: #6A1B9A;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+          .value-item span {
+            font-weight: 600;
+            color: var(--color-primary);
+            
+            display: block;
+        }
+
+        /* Pilares */
+        .pillars {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .pillar {
+            flex: 1;
+            min-width: 250px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .pillar:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .pillar h3 {
+            font-family: 'Roboto Slab', serif;
+            color: #1A237E;
+            margin-top: 0;
+        }
+
+        .pillar i {
+            font-size: 2em;
+            color: #FB8C00;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Equipo */
+        .team-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-top: 3px solid #6A1B9A;
+        }
+
+        .team-section h2 {
+            font-family: 'Roboto Slab', serif;
+            color: #1A237E;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 25px;
+        }
+
+        .team-section i {
+            color: #6A1B9A;
+            margin-right: 10px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .team-member {
+            background: #f0f7f7;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 3px solid #1A237E;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .team-member:hover {
+            background: #e0f2f1;
+            transform: translateX(5px);
+        }
+
+        .name {
+            font-weight: 600;
+            color: #1A237E;
+            font-size: 1.1em;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer p {
+            margin: 0;
+            font-size: 0.9em;
+            color: #333;
+        }
+
+        .footer-note {
+            font-style: italic;
+            margin-top: 10px !important;
+            color: #1A237E !important;
+        }
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .header p {
+                font-size: 1em;
+            }
+            
+            .section, .pillar {
+                min-width: 100%;
+            }
+            
+            .values-grid {
+                grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            }
+        }

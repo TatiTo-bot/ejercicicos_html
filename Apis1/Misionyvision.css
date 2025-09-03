@@ -1,0 +1,159 @@
+:root {
+    --azul-oscuro: #0a3d62;
+    --azul-secundario: #3c6382;
+    --azul-claro: #82ccdd;
+    --blanco: #ffffff;
+    --gris-oscuro: #1e272e;
+}
+
+body {
+    font-family: 'lora';
+    background-color: var(--blanco);
+    color: var(--gris-oscuro);
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-secundario));
+    color: var(--blanco);
+    padding: 60px 20px 40px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.header p {
+    font-size: 1.2rem;
+    font-weight: 500;
+    opacity: 0.85;
+}
+
+/* Contenedor */
+.container {
+    max-width: 960px;
+    margin: 50px auto 80px;
+    padding: 0 20px;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: nowrap;
+    perspective: 1500px; /* Para el 3D flip */
+}
+
+/* Flip card wrapper */
+.card {
+    width: 450px;
+    height: 300px;
+    cursor: pointer;
+    perspective: 1500px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d;
+    box-shadow: 0 8px 24px rgba(10, 61, 98, 0.15);
+    border-radius: 18px;
+}
+
+/* Al activar la clase flipped se voltea */
+.card.flipped .card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Frente de la tarjeta */
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+    backface-visibility: hidden;
+    color: var(--blanco);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Frente (solo título) */
+.card-front {
+    background-color: var(--azul-oscuro);
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    box-shadow: 0 8px 24px rgba(10, 61, 98, 0.3);
+    border: 3px solid var(--azul-claro);
+    user-select: none;
+    text-align: center;
+}
+
+/* Reverso (contenido) */
+.card-back {
+    background-color: var(--blanco);
+    color: var(--gris-oscuro);
+    transform: rotateY(180deg);
+    font-size: 1rem;       /* tamaño de letra reducido */
+    line-height: 1.6;      /* línea un poco más ajustada */
+    box-shadow: 0 8px 24px rgba(10, 61, 98, 0.15);
+    overflow-y: auto;
+    text-align: justify;
+    padding-right: 15px;   /* espacio para que no quede pegado al borde */
+}
+
+/* Botón Volver */
+.back-button {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(10, 61, 98, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+}
+
+.back-button:hover {
+    background-color: var(--azul-secundario);
+    transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 25px 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    box-shadow: 0 -6px 15px rgba(10, 61, 98, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+    .container {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 450px;
+        height: 320px;
+        margin: 0 auto;
+    }
+}

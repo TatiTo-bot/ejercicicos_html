@@ -1,0 +1,455 @@
+
+:root {
+    --azul-oscuro: #0a2463;
+    --azul-medio: #3e5c9a;
+    --azul-claro: #5b7bb4;
+    --azul-suave: #e6f0ff;
+    --blanco: #ffffff;
+    --gris-claro: #f5f7fa;
+    --dorado: #FFD700;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lora', sans-serif;
+    background-color: var(--gris-claro);
+    color: #333;
+}
+
+/* Encabezado con Degradado */
+.header {
+    background: linear-gradient(135deg, var(--azul-oscuro) 0%, var(--azul-medio) 100%);
+    color: var(--blanco);
+    padding: 5rem 0 4rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.header::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+}
+
+.header h1 {
+    font-family: 'lora', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.header p {
+    font-family: 'lora', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-top: 1rem;
+    letter-spacing: 1px;
+    opacity: 0.9;
+}
+
+/* Contenedor Principal */
+.container {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+/* Sección del Encargado */
+.encargado-section {
+    background: var(--blanco);
+    border-radius: 10px;
+    padding: 2.5rem;
+    margin: 3rem 0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    border-left: 5px solid var(--azul-medio);
+}
+
+.encargado-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--gris-claro);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-right: 2.5rem;
+}
+
+.encargado-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.encargado-titulo {
+    font-family: 'lora', sans-serif;
+    color: var(--azul-oscuro);
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.encargado-cargo {
+    font-family: 'lora', sans-serif;
+    color: var(--azul-medio);
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.encargado-desc {
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.encargado-contacto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.contacto-item {
+    display: flex;
+    align-items: center;
+    color: var(--azul-oscuro);
+}
+
+.contacto-icono {
+    margin-right: 0.7rem;
+    color: var(--azul-medio);
+    font-size: 1.2rem;
+}
+
+/* Sección de Disciplinas */
+.disciplinas-titulo {
+    text-align: center;
+    font-family: 'lora', sans-serif;
+    color: var(--azul-oscuro);
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.disciplinas-titulo::after {
+    content: "";
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--azul-oscuro), var(--azul-claro), var(--azul-oscuro));
+}
+
+.disciplinas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 4rem 0;
+}
+
+.disciplina-card {
+    background: var(--blanco);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+    position: relative;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.disciplina-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.disciplina-icono {
+    font-size: 3.5rem;
+    color: var(--azul-oscuro);
+    margin: 1.5rem 0;
+    transition: all 0.3s ease;
+}
+
+.disciplina-card:hover .disciplina-icono {
+    color: var(--azul-medio);
+    transform: scale(1.1);
+}
+
+.disciplina-nombre {
+    font-family: 'lora', sans-serif;
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+    color: var(--azul-oscuro);
+}
+
+.disciplina-desc {
+    padding: 0 1.5rem 1.5rem;
+    font-size: 0.95rem;
+    color: var(--azul-medio);
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: var(--dorado);
+    color: var(--azul-oscuro);
+    padding: 0.3rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* Estilos para las páginas de deportes */
+.deporte-header {
+    background: linear-gradient(135deg, var(--azul-oscuro) 0%, var(--azul-medio) 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.deporte-header h1 {
+    font-family: 'lora', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.deporte-header .badge {
+    position: relative;
+    top: auto;
+    right: auto;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+.deporte-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.deporte-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.deporte-info {
+    flex: 1;
+    min-width: 300px;
+    background: var(--blanco);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid var(--azul-medio);
+}
+
+.deporte-info h2 {
+    font-family: 'lora', sans-serif;
+    color: var(--azul-oscuro);
+    margin-top: 0;
+    border-bottom: 2px solid var(--azul-suave);
+    padding-bottom: 0.5rem;
+}
+
+.deporte-info p,
+.deporte-info ul {
+    line-height: 1.7;
+    color: #555;
+}
+
+.deporte-info li {
+    margin-bottom: 0.5rem;
+}
+
+.deporte-gallery {
+    flex: 1;
+    min-width: 300px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.gallery-item {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    height: 200px;
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.main-image {
+    width: 100%;
+    height: 350px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.back-button {
+    background-color: transparent;
+    display: inline-block;
+    margin: 30px auto;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #1a3a8f 0%, #3a6ea5 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-family: 'lora', sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: background-color 0.4s, color 0.4s, transform 0.4s;
+    box-shadow: 0 4px 15px rgba(26, 58, 143, 0.2);
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    overflow: hidden;
+    top: -19px;
+    left: 0px;
+}
+
+.back-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(26, 58, 143, 0.3);
+}
+
+.back-button:active {
+    transform: translateY(1px);
+}
+
+.back-button::before {
+    content: "←";
+    margin-right: 8px;
+}
+
+.footer {
+    margin-top: 30px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.2);
+    font-size: 0.9em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2.5rem;
+    }
+
+    .header p {
+        font-size: 1rem;
+    }
+
+    .encargado-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem;
+    }
+
+    .encargado-img {
+        margin-right: 0;
+        margin-bottom: 1.5rem;
+        width: 150px;
+        height: 150px;
+    }
+
+    .encargado-contacto {
+        justify-content: center;
+    }
+
+    .disciplinas-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .disciplinas-titulo {
+        font-size: 2rem;
+    }
+
+    .deporte-header h1 {
+        font-size: 2.2rem;
+    }
+
+    .deporte-content {
+        flex-direction: column;
+    }
+
+    .main-image {
+        height: 250px;
+    }
+}
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 2rem 0;
+            background-color: var(--azul-principal);
+            color: var(--azul-claro);
+            font-size: 0.9rem;
+            margin-top: 4rem;
+            box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .header h1 { font-size: 3.2rem; }
+            .header p { font-size: 1.15rem; }
+            .container { padding: 0 2rem; }
+            .projects-container { gap: 2rem; }
+            .section-header h2 { font-size: 2.4rem; }
+        }
+
+        @media (max-width: 768px) {
+            .navbar ul { flex-direction: column; text-align: center; }
+            .navbar a { margin: 0.2rem 0; }
+            .dropdown-menu { position: static; opacity: 1; visibility: visible; transform: none; margin-top: 0.5rem; }
+            
+            .header { padding: 4rem 0 3rem; border-radius: 0; }
+            .header h1 { font-size: 2.8rem; }
+            .header p { font-size: 1rem; }
+            
+            .container { padding: 0 1.5rem; margin: 2rem auto; }
+            .projects-container { grid-template-columns: 1fr; gap: 1.5rem; }
+            .section-header h2 { font-size: 2rem; }
+            .section-divider { margin: 3rem 0; }
+        }
+
+

@@ -1,0 +1,278 @@
+/* Add this to your CSS */
+a {
+    text-decoration: none;
+    color: inherit; /* This will make the link inherit the color from its parent, if not specified elsewhere */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body { /* O el selector del elemento que quieres que ocupe toda la página */
+    background-image: url('Fotos/PlantillaApis.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat; /* También recomendable con esta opción */
+}
+
+.menu-container {
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    margin-top: 350px;
+}
+
+.menu-header {
+    padding: 20px;
+    background: #ffe032;
+    border-radius: 15px;
+    box-shadow: 5px 5px 2px black;
+    border: #000000;
+    width: 200px;
+}
+
+.menu-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+}
+
+.menu-items {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    align-items: center;
+    padding: 0;
+    position: relative;
+}
+
+.menu-item {
+    width: 280px;
+    padding: 16px;
+    border-radius: 80px;
+    box-shadow: 5px 5px 2px black;
+    border-color: rgb(0, 0, 0);
+    text-align: center;
+    cursor: pointer;
+    font-size: 30px;
+    color: black;
+    font-weight: 500;
+    transition: all 0.2s;
+    position: relative;
+}
+
+/* Colores de fondo */
+.menu-item:nth-child(1) {
+    background: #64B5F6;
+}
+
+.menu-item:nth-child(2) {
+    background: #42A5F5;
+}
+
+.menu-item:nth-child(3) {
+    background: #2196F3;
+}
+
+.menu-item:nth-child(4) {
+    background: #1976D2;
+}
+
+.menu-item:nth-child(5) {
+    background: #0D47A1;
+    color: white;
+}
+
+/* Efecto hover */
+.menu-item:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Contenedores de hexágonos */
+.hexagon-container {
+    display: none;
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    z-index: 2;
+}
+
+/* Hexágonos para "Nosotros" */
+#hexContainerNosotros {
+    left: 400px;
+    top: 60%;
+    transform: translateY(-50%);
+}
+
+/* Hexágonos para "Servicios" */
+#hexContainerServicios {
+    left: -10px;
+    top: 60%;
+    transform: translateY(70%);
+}
+
+/* Hexágonos para "Académico" (lado derecho) */
+#hexContainerAcademico {
+    left: 280px;
+    top: 70%;
+    transform: translateY(-50%);
+}
+
+.hexagon {
+    position: absolute;
+    width: 90px;
+    height: 104px;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: center;
+    font-size: 14px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: #333;
+    background: linear-gradient(135deg, #FFF9C4, #FFD54F);
+}
+
+.hexagon:hover {
+    background: linear-gradient(135deg, #FFEE58, #FBC02D);
+    transform: scale(1.1);
+    z-index: 10;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo para los hexágonos de "Nosotros" */
+#hexContainerNosotros .hexagon:nth-child(1) {
+    /* Arriba */
+    top: -50px;
+    left: 200%;
+    margin-left: -150px;
+}
+
+#hexContainerNosotros .hexagon:nth-child(2) {
+    /* Derecha */
+    top: 50%;
+    left: 200px;
+    margin-top: -65px;
+}
+
+#hexContainerNosotros .hexagon:nth-child(3) {
+    /* Abajo */
+    top: 120px;
+    left: 200%;
+    margin-left: -150px;
+}
+
+#hexContainerNosotros .hexagon:nth-child(4) {
+    /* Izquierda */
+    top: 10%;
+    left: 300px;
+    margin-top: 15px;
+}
+
+/* Estilo para los hexágonos de "Servicios" */
+#hexContainerServicios .hexagon:nth-child(1) {
+    /* Arriba */
+    top: -80px;
+    left: 200%;
+    margin-left: -150px;
+}
+
+#hexContainerServicios .hexagon:nth-child(2) {
+    /* Derecha */
+    top: 35%;
+    left: 200px;
+    margin-top: -65px;
+}
+
+#hexContainerServicios .hexagon:nth-child(3) {
+    /* Abajo */
+    top: -80px;
+    left: 150%;
+    margin-left: -150px;
+}
+
+#hexContainerServicios .hexagon:nth-child(4) {
+    /* Izquierda */
+    top: -50%;
+    left: 200px;
+    margin-top: -65px;
+}
+
+/* Estilo para los 2 hexágonos de "Académico" */
+#hexContainerAcademico .hexagon:nth-child(1) {
+    /* Superior derecho */
+    top: 70px;
+    left: 950px;
+}
+
+#hexContainerAcademico .hexagon:nth-child(2) {
+    /* Inferior derecho */
+    top: 70px;
+    left: 850px;
+}
+
+/* Media query para móviles */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+        align-items: flex-start;
+        overflow-x: auto;
+    }
+
+    .menu-container {
+        margin-top: 50px;
+    }
+
+    /* Asegurar que los hexágonos se mantengan en su posición relativa */
+    .hexagon-container {
+        position: fixed;
+    }
+
+    /* Ajustar contenedores para móviles */
+    #hexContainerNosotros {
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    #hexContainerServicios {
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, 30%);
+    }
+
+    #hexContainerAcademico {
+        left: 50%;
+        top: 50%;
+        transform: translate(30%, -50%);
+    }
+
+    /* Ajustar posición de los hexágonos individuales */
+    #hexContainerAcademico .hexagon:nth-child(1),
+    #hexContainerAcademico .hexagon:nth-child(2) {
+        left: auto;
+        right: 0;
+    }
+}
